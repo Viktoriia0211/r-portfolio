@@ -1,0 +1,7 @@
+# copyrighted source material: do not upload
+pdf/
+texts/
+# R housekeeping
+.Rproj.user/
+.Rhistory
+.RData
