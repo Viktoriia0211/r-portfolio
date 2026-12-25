@@ -1,0 +1,19 @@
+doc,file,region,industry,from,to,ocr
+Beiersdorf,Beiersdorf.pdf,EU,Cosmetics,48,161,auto
+Chicmax,Chicmax.pdf,China,Cosmetics,13,86,never
+Colgate,Colgate-Palmolive.pdf,USA,Cosmetics,NA,NA,auto
+Coty,Coty.pdf,USA,Cosmetics,1,99,auto
+Geely,Geely.pdf,China,Auto,NA,NA,auto
+GM,General Motors.pdf,USA,Auto,NA,NA,auto
+Henkel,Henkel.pdf,EU,Cosmetics,1,116,auto
+Kenvue,Kenvue.pdf,USA,Cosmetics,1,66,auto
+Mercedes,Mercedes-benz.pdf,EU,Auto,106,223,auto
+Nio,Nio.pdf,China,Auto,NA,NA,auto
+Puig,Puig.pdf,EU,Cosmetics,14,278,auto
+Renault,Renault.pdf,EU,Auto,81,294,auto
+Rivian,Rivian.pdf,USA,Auto,NA,NA,auto
+Saic,Saic.pdf,China,Auto,NA,NA,auto
+Jahwa,Shanghai Jahwa.pdf,China,Cosmetics,1,108,auto
+Stellantis,Stellantis.pdf,EU,Auto,1,159,auto
+Tesla,Tesla.pdf,USA,Auto,NA,NA,auto
+Yatsen,Yatsen.pdf,China,Cosmetics,NA,NA,auto
